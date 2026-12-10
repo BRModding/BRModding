@@ -11,4 +11,3 @@
 - 📫 How to reach me: brteam020@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I Have 40k subs on youtube
--->
