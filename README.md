@@ -10,4 +10,4 @@
 - 📫 How to reach me: brteam020@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I Have 40k subs on youtube
-- 🧑‍💻 I'm currentlu working on making my website brmods.lol better
+- 🧑‍💻 I'm currently working on making my website brmods.lol better
